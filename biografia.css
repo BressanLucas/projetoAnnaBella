@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+body {
+background: lightgray url(image/fundo.png);
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ text-align: center;
+}
+
+#menu {
+   
+    font-size: 20px;
+    padding: 20px;
+    background-color: gray;
+    
+    
+}
+#inicial {
+    border: 2px solid rgb(65, 64, 64);
+}
+a {
+ text-decoration: none;
+ font-size: 20px;
+ color: rgb(65, 64, 64);
+
+}
+#descricao {
+    background-color: white;
+    border: 1.5em solid white;
+   
+
+}
+h1 {
+    font-size: 20px;
+    color: rgb(65, 64, 64);
+    font-size: 1.5em;
+}
+#rodape {
+    text-align: center;
+    background-color: black;
+    color: gray;
+}
